@@ -1,0 +1,15 @@
+spring.data.mongodb.uri=${MONGODB_URI}
+spring.data.mongodb.database=${MONGODB_DATABASE}
+server.port=${SERVER_PORT:8080}
+app.jwt.secret=${APP_JWT_SECRET}
+
+spring.kafka.bootstrap-servers=${KAFKA_BOOTSTRAP_SERVERS}
+spring.kafka.consumer.group-id=${KAFKA_CONSUMER_GROUP_ID}
+spring.kafka.consumer.auto-offset-reset=${KAFKA_CONSUMER_AUTO_OFFSET_RESET}
+spring.kafka.consumer.key-deserializer=${KAFKA_CONSUMER_KEY_DESERIALIZER}
+spring.kafka.consumer.value-deserializer=${KAFKA_CONSUMER_VALUE_DESERIALIZER}
+spring.kafka.consumer.properties.spring.json.trusted.packages=${KAFKA_TRUSTED_PACKAGES}
+spring.kafka.producer.key-serializer=${KAFKA_PRODUCER_KEY_SERIALIZER}
+spring.kafka.producer.value-serializer=${KAFKA_PRODUCER_VALUE_SERIALIZER}
+
+lucene.index.basepath=${LUCENE_INDEX_BASEPATH:./lucene-index}
